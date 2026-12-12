@@ -1,0 +1,27 @@
+{
+  "eng": {
+    "legacy_macro_literal_space_lower": 1.2652056277056274,
+    "macro_whitespace_lower": 1.2830627705627704,
+    "micro_whitespace_lower": 1.2692307692307692,
+    "micro_whitespace_preserve_case": 1.2307692307692308,
+    "nfc_changed_lines": 0
+  },
+  "hin": {
+    "legacy_macro_literal_space_lower": 7.44845238095238,
+    "macro_whitespace_lower": 7.598452380952381,
+    "micro_whitespace_lower": 7.524590163934426,
+    "micro_whitespace_preserve_case": 7.524590163934426,
+    "nfc_changed_lines": 0
+  },
+  "random_seed_probe": {
+    "token_ids_before_reseed": [32, 2206, 49228, 11241, 7509, 2198, 13],
+    "token_ids_after_reseed": [32, 2206, 49228, 11241, 7509, 2198, 13],
+    "identical": true
+  },
+  "ratios": {
+    "legacy_macro_literal_space_lower": 5.887147684016938,
+    "macro_whitespace_lower": 5.9221205347728905,
+    "micro_whitespace_lower": 5.928464977645306,
+    "micro_whitespace_preserve_case": 6.1137295081967205
+  }
+}

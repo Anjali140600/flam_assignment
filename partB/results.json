@@ -1,0 +1,30 @@
+{
+  "kv_bytes_per_token": 114688,
+  "capacity": {
+    "available_kv_bytes": 12080000000.0,
+    "bytes_per_sequence": 469762048,
+    "fractional_sequences": 25.71514674595424,
+    "full_sequences": 25
+  },
+  "log": {
+    "batch24": {
+      "reported_total_tok_s": 1607.4,
+      "rederived_total_tok_s": 1607.3250490516677,
+      "output_goodput_direct_tok_s": 200.91563113145847,
+      "output_goodput_from_reported_tok_s": 200.99058207979078,
+      "kv_cache_util": 0.93,
+      "preempted_seqs": 0
+    },
+    "batch48": {
+      "current_output_goodput_tok_s": 162.31424608678424,
+      "current_wall_s": 151.41,
+      "preempted_seqs": 23
+    },
+    "cap_at_24_prediction": {
+      "two_wave_wall_s": 122.32,
+      "output_goodput_tok_s": 200.91563113145847,
+      "goodput_change_percent": 23.78188358404185,
+      "wall_time_change_percent": -19.212733637144186
+    }
+  }
+}
